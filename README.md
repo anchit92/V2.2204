@@ -4,11 +4,11 @@ Voron 2.4 klipper files
 Basic INFO-
   350mmx350mmx350mm spec
   BTT octopus Board
-  hartk 3.2 toolhead Board
+  sb2209
   stealthburner 
-
+  sensorless homing
 Current Mods-
- nozzle brush
- orbiter extruder
  Nevermore
+ Box Turtle
+ 
  
